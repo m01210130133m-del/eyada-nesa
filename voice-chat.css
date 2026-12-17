@@ -1,0 +1,23 @@
+/* Conversational voice assistant */
+.voice-chat{position:relative;display:inline-flex;align-items:center}
+.voice-chat-trigger{border:1px solid #d6b36a;border-radius:11px;background:#d6b36a;color:#102b3a;padding:9px 13px;font-weight:900;white-space:nowrap}
+.voice-chat-panel{position:absolute;z-index:80;top:calc(100% + 10px);left:0;width:min(390px,92vw);max-height:min(76vh,650px);display:flex;flex-direction:column;gap:10px;padding:14px;border:1px solid #d8e1e4;border-radius:16px;background:#fff;box-shadow:0 16px 45px #102b3a30;color:#172b35}
+.voice-chat-heading{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.voice-chat-heading b,.voice-chat-heading small{display:block}
+.voice-chat-heading small{color:#78878d;font-size:11px;margin-top:3px}
+.voice-chat-close{width:32px;height:32px;border:0;border-radius:9px;background:#edf2f3;color:#102b3a;font-size:22px}
+.voice-chat-privacy{padding:9px;border-radius:10px;background:#fff6e8;color:#815b1f;font-size:11px;line-height:1.7}
+.voice-chat-messages{display:flex;flex-direction:column;gap:8px;overflow:auto;min-height:110px;max-height:290px;padding:3px}
+.voice-chat-empty{color:#718087;font-size:13px;line-height:1.8;text-align:center;padding:12px}
+.voice-chat-message{max-width:90%;padding:9px 11px;border-radius:12px;font-size:13px;line-height:1.8;white-space:pre-wrap;overflow-wrap:anywhere}
+.voice-chat-message.user{align-self:flex-start;background:#eaf1f3}
+.voice-chat-message.assistant{align-self:flex-end;background:#102b3a;color:#fff}
+.voice-chat-form{display:flex;align-items:center;gap:6px}
+.voice-chat-form input{min-width:0;margin:0;flex:1;padding:9px}
+.voice-chat-form button{white-space:nowrap;padding:8px 10px}
+.voice-chat-mic{border:1px solid #d6b36a;border-radius:10px;background:#fff8e9;color:#73551d;min-width:42px}
+.voice-chat-mic.active{background:#a3312a;color:#fff;border-color:#a3312a}
+.voice-chat-status{margin:0;color:#8a641f;font-size:12px;line-height:1.7}
+.voice-chat-footer{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.voice-chat-footer small{color:#829097;font-size:10px;line-height:1.5;text-align:left}
+@media(max-width:760px){.header-actions{gap:7px}.voice-chat-panel{left:auto;right:0;width:min(92vw,390px)}}
